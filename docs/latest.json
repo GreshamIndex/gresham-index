@@ -1,14 +1,14 @@
 {
  "index": "Gresham Index",
  "version": "1.0.1",
- "value": 0.1632,
+ "value": 0.1549,
  "zone": "stack_2x",
  "zone_name": "Strong Accumulation",
  "zone_short": "Strong Accum.",
  "action": "Buy 2× your base + deploy 8%/wk of reserve",
- "price_usd": 59332.6,
- "data_through": "2026-11-28",
- "computed_at": "2026-11-29T19:23:11.908Z",
+ "price_usd": 59675.08,
+ "data_through": "2026-11-29",
+ "computed_at": "2026-11-30T01:59:19.678Z",
  "stale": false,
  "attribution": "Data: CoinMetrics Community (CC BY-NC 4.0)"
 }
