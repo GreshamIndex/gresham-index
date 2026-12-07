@@ -1294,6 +1294,15 @@
    "price_usd": 42835.44,
    "computed_at": "2026-12-06T01:45:09.581Z",
    "stale": false
+  },
+  {
+   "date": "2026-12-06",
+   "value": 0.059,
+   "zone": "stack_3x",
+   "zone_name": "Heavy Accumulation",
+   "price_usd": 46334.58,
+   "computed_at": "2026-12-07T01:55:09.069Z",
+   "stale": false
   }
  ]
 }
