@@ -1,14 +1,14 @@
 {
  "index": "Gresham Index",
  "version": "1.0.1",
- "value": 0.059,
+ "value": 0.062,
  "zone": "stack_3x",
  "zone_name": "Heavy Accumulation",
  "zone_short": "Heavy Accum.",
  "action": "Buy 3× your base + deploy 15%/wk of reserve",
  "price_usd": 46334.58,
  "data_through": "2026-12-06",
- "computed_at": "2026-12-07T01:55:09.069Z",
+ "computed_at": "2026-12-07T14:47:39.503Z",
  "stale": false,
  "attribution": "Data: CoinMetrics Community (CC BY-NC 4.0)"
 }
