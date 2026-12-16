@@ -8,7 +8,7 @@
  "action": "Buy 3× your base + deploy 15%/wk of reserve",
  "price_usd": 45643.53,
  "data_through": "2026-12-14",
- "computed_at": "2026-12-15T08:44:10.649Z",
- "stale": false,
+ "computed_at": "2026-12-16T00:04:23.277Z",
+ "stale": true,
  "attribution": "Data: CoinMetrics Community (CC BY-NC 4.0)"
 }
