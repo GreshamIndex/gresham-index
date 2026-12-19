@@ -6,9 +6,9 @@
  "zone_name": "Heavy Accumulation",
  "zone_short": "Heavy Accum.",
  "action": "Buy 3× your base + deploy 15%/wk of reserve",
- "price_usd": 44877.31,
- "data_through": "2026-12-17",
- "computed_at": "2026-12-18T21:13:09.158Z",
+ "price_usd": 45730.25,
+ "data_through": "2026-12-18",
+ "computed_at": "2026-12-19T09:53:38.417Z",
  "stale": false,
  "attribution": "Data: CoinMetrics Community (CC BY-NC 4.0)"
 }
